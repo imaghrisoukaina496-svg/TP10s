@@ -1,0 +1,32 @@
+{
+    "options": {
+        "schema": "universite_dev",
+        "table": "inscriptions_csv",
+        "columns": [
+            "id_inscription",
+            "id_etudiant",
+            "id_cours",
+            "date_inscription",
+            "note",
+            "statut",
+            "created_at"
+        ],
+        "defaultCharacterSet": "utf8mb4",
+        "fieldsTerminatedBy": "\t",
+        "fieldsEnclosedBy": "",
+        "fieldsOptionallyEnclosed": false,
+        "fieldsEscapedBy": "\\",
+        "linesTerminatedBy": "\n"
+    },
+    "triggers": [],
+    "includesData": true,
+    "includesDdl": true,
+    "extension": "tsv.zst",
+    "chunking": true,
+    "compression": "zstd",
+    "primaryIndex": [
+        "id_inscription"
+    ],
+    "partitions": [],
+    "basenames": {}
+}

@@ -1,0 +1,32 @@
+{
+    "options": {
+        "schema": "universite_dev",
+        "table": "etudiant",
+        "columns": [
+            "id_etudiant",
+            "matricule",
+            "nom",
+            "prenom",
+            "email",
+            "date_naissance",
+            "created_at"
+        ],
+        "defaultCharacterSet": "utf8mb4",
+        "fieldsTerminatedBy": "\t",
+        "fieldsEnclosedBy": "",
+        "fieldsOptionallyEnclosed": false,
+        "fieldsEscapedBy": "\\",
+        "linesTerminatedBy": "\n"
+    },
+    "triggers": [],
+    "includesData": true,
+    "includesDdl": true,
+    "extension": "tsv.zst",
+    "chunking": true,
+    "compression": "zstd",
+    "primaryIndex": [
+        "id_etudiant"
+    ],
+    "partitions": [],
+    "basenames": {}
+}

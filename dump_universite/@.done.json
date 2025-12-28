@@ -1,0 +1,18 @@
+{
+    "end": "2025-12-28 23:06:11",
+    "dataBytes": 1085,
+    "tableDataBytes": {
+        "universite_dev": {
+            "cours": 157,
+            "etudiant": 336,
+            "inscription": 296,
+            "inscriptions_csv": 296
+        }
+    },
+    "chunkFileBytes": {
+        "universite_dev@cours@@0.tsv.zst": 157,
+        "universite_dev@etudiant@@0.tsv.zst": 336,
+        "universite_dev@inscription@@0.tsv.zst": 296,
+        "universite_dev@inscriptions_csv@@0.tsv.zst": 296
+    }
+}

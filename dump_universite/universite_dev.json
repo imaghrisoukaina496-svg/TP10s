@@ -1,0 +1,22 @@
+{
+    "schema": "universite_dev",
+    "includesDdl": true,
+    "includesViewsDdl": true,
+    "includesData": true,
+    "tables": [
+        "etudiant",
+        "cours",
+        "inscription",
+        "inscriptions_csv"
+    ],
+    "views": [],
+    "events": [],
+    "functions": [],
+    "procedures": [],
+    "basenames": {
+        "etudiant": "universite_dev@etudiant",
+        "cours": "universite_dev@cours",
+        "inscription": "universite_dev@inscription",
+        "inscriptions_csv": "universite_dev@inscriptions_csv"
+    }
+}
